@@ -21,4 +21,4 @@ Vrijdag was het weer eens tijd voor mentoring hier hebben de eerstejaars de DLC 
 
 ## 23 Oktober
 
-Woensdag begonnen de eerstejaars met de no mouse challenge. Hier moesten ze hun trackpad uitzetten en verschillende opdrachten uitvoeren. Daarna hebben we met de mensen die ook bij Oncollaboration zitten de laatste sprintreview doorgenomen en bekeken wat er beter kan.
+Woensdag begonnen de eerstejaars met de no mouse challenge. Hier moesten ze hun trackpad uitzetten en verschillende opdrachten uitvoeren. Daarna hebben we met de mensen die ook bij Oncollaboration zitten de laatste sprintreview doorgenomen en bekeken wat er beter kan. Tenslotte heb ik nog met Kaan de code van Mikiyas bekeken.
